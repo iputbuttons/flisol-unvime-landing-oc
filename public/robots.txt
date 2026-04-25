@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://flisol.unvime.edu.ar/sitemap.xml
